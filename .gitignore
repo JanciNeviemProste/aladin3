@@ -1,0 +1,41 @@
+# === GDPR / osobné údaje — NIKDY neuploadovať ===
+*.pdf
+Skupiny/
+Digitálny seminár/
+temp_gdpr*/
+temp_pp*/
+Kod/student_groups.csv
+Kod/NENAJDENI_STUDENTI*
+Kod/learning_stats.json
+Kod/final_test.txt
+Kod/swot_output.txt
+Kod/test_output.txt
+test_output.txt
+Kod/=*
+
+# === Python cache ===
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.coverage
+htmlcov/
+
+# === Claude / per-machine settings ===
+.claude/
+
+# === Zálohy a dočasné súbory ===
+*.backup
+*.CHYBNY_BACKUP
+*.bak
+NUL
+nul
+
+# === Logy ===
+*.log
+
+# === OS / editor ===
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

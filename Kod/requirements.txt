@@ -1,0 +1,28 @@
+# SWOT.py - PDF Document Processing System
+# Python Dependencies
+
+# PDF Processing
+PyPDF2>=3.0.0              # PDF reading and writing
+
+# OCR (Optical Character Recognition)
+pytesseract>=0.3.10        # Python wrapper for Tesseract OCR
+pdf2image>=1.16.0          # Convert PDF pages to PIL images
+Pillow>=10.0.0             # Image processing (required by pdf2image)
+
+# Utilities
+tqdm>=4.65.0               # Progress bars
+rapidfuzz>=3.0.0           # Fast C++ fuzzy string matching (FÁZA 7, BOD #1)
+
+# Image Processing
+opencv-python==4.8.1.78    # Image deskewing and preprocessing
+numpy<2,>=1.21.2           # NumPy 1.x required for OpenCV compatibility
+
+# FÁZA 7, BOD #5: Multi-OCR Ensemble (EasyOCR fallback)
+easyocr>=1.7.0             # EasyOCR fallback for poor quality scans (optional but recommended)
+
+# Testing (optional)
+pytest>=7.4.0              # Unit testing framework
+pytest-cov>=4.1.0          # Test coverage reports
+
+# Development (optional)
+mypy>=1.5.0                # Static type checking
